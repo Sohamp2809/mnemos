@@ -276,6 +276,20 @@ mnemos/
 
 ---
 
+---
+
+## Use Cases
+
+**Multi-Agent Assistants** — Multiple agents (coder, planner, support) share one memory. When the user updates a preference with one agent, all agents see the change immediately.
+
+**Customer Support Bots** — Customer says "I moved to Austin" in chat. The bot updates their location and archives the old "lives in San Francisco" fact. Next agent in the queue sees only current info.
+
+**Personal AI with Long-Term Memory** — Over weeks of conversation, facts evolve. The user got promoted, changed tech stacks, switched teams. Mnemos keeps the timeline clean instead of accumulating contradictions.
+
+**RAG Pipelines with Evolving Knowledge** — Your knowledge base has versioned documents. When v2 contradicts v1, Mnemos resolves it at ingestion so retrieval always returns current facts.
+
+---
+
 ## Known Limitations
 
 **Long-context single-hop over-deletion.** On contexts >32K tokens with thousands of entities, the conflict engine sometimes flags similar-but-non-contradictory facts (e.g., "David works at Google" vs "Sarah works at Microsoft") as conflicts because their embedding similarity exceeds the threshold. This is the primary accuracy gap on the single-hop long-context splits. Adaptive per-context-length thresholds would address this.
