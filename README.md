@@ -5,7 +5,6 @@
   <a href="https://github.com/Sohamp2809/mnemos/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
   <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.10+-blue.svg" alt="Python 3.10+"></a>
   <a href="https://huggingface.co/datasets/ai-hyz/MemoryAgentBench"><img src="https://img.shields.io/badge/benchmark-MemoryAgentBench-green.svg" alt="MemoryAgentBench"></a>
-  <a href="https://arxiv.org/abs/2507.05257"><img src="https://img.shields.io/badge/paper-ICLR%202026-orange.svg" alt="ICLR 2026"></a>
 </p>
 
 <p align="center">
