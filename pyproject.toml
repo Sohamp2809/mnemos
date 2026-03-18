@@ -1,0 +1,77 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mnemos"
+version = "0.1.0"
+description = "Multi-Agent Memory OS with Decay Engine — dual memory system with conflict resolution for LLM agents"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Mnemos Contributors"},
+]
+keywords = [
+    "llm", "memory", "agents", "multi-agent",
+    "conflict-resolution", "decay", "conversational-ai",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "ruff>=0.1.0",
+    "mypy>=1.5",
+]
+embeddings = [
+    "sentence-transformers>=2.2",
+    "numpy>=1.24",
+]
+postgres = [
+    "asyncpg>=0.28",
+    "psycopg2-binary>=2.9",
+]
+redis = [
+    "redis>=5.0",
+]
+benchmarks = [
+    "openai>=1.0",
+    "tqdm>=4.65",
+]
+all = [
+    "mnemos[dev,embeddings,postgres,redis,benchmarks]",
+]
+
+[project.urls]
+Homepage = "https://github.com/mnemos-ai/mnemos"
+Documentation = "https://github.com/mnemos-ai/mnemos/tree/main/docs"
+Repository = "https://github.com/mnemos-ai/mnemos"
+Issues = "https://github.com/mnemos-ai/mnemos/issues"
+
+[tool.setuptools.packages.find]
+include = ["mnemos*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false

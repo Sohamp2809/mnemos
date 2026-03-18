@@ -1,0 +1,55 @@
+{
+  "benchmark": "MemoryAgentBench",
+  "split": "Conflict_Resolution",
+  "engine": "mnemos_with_embeddings",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "llm": "gpt-4.1-mini",
+  "examples": 8,
+  "total_questions": 800,
+  "mnemos_accuracy": 35.75,
+  "naive_accuracy": 40.12,
+  "delta_pp": -4.38,
+  "elapsed_seconds": 13827.7,
+  "by_source": {
+    "factconsolidation_mh_6k": {
+      "mnemos": 27.0,
+      "naive": 9.0,
+      "n": 100
+    },
+    "factconsolidation_mh_32k": {
+      "mnemos": 11.0,
+      "naive": 3.0,
+      "n": 100
+    },
+    "factconsolidation_mh_64k": {
+      "mnemos": 8.0,
+      "naive": 6.0,
+      "n": 100
+    },
+    "factconsolidation_mh_262k": {
+      "mnemos": 2.0,
+      "naive": 2.0,
+      "n": 100
+    },
+    "factconsolidation_sh_6k": {
+      "mnemos": 90.0,
+      "naive": 69.0,
+      "n": 100
+    },
+    "factconsolidation_sh_32k": {
+      "mnemos": 65.0,
+      "naive": 80.0,
+      "n": 100
+    },
+    "factconsolidation_sh_64k": {
+      "mnemos": 55.0,
+      "naive": 76.0,
+      "n": 100
+    },
+    "factconsolidation_sh_262k": {
+      "mnemos": 28.0,
+      "naive": 76.0,
+      "n": 100
+    }
+  }
+}
